@@ -136,7 +136,7 @@ const AdminDashboard = ({
     return (
         <div className="space-y-6">
             <h2 className="text-2xl font-bold text-gray-900 dark:text-white flex items-center">
-                University Admin Dashboard
+                Admin Dashboard
             </h2>
 
             {/* Student Registration */}
@@ -388,7 +388,7 @@ const AdminDashboard = ({
                     <QRCodeCanvas
                         id="qrcode-canvas"
                         value={qrData}
-                        size={100}
+                        size={120}
                         level="H" // High error correction
                         includeMargin={true}
                     />
@@ -787,7 +787,7 @@ const StudentDashboard = ({
                                 <QRCodeCanvas
                                     id="qrcode-canvas"
                                     value={qrData}
-                                    size={100}
+                                    size={120}
                                     level="H" // High error correction
                                     includeMargin={true}
                                 />
@@ -1580,7 +1580,7 @@ function App() {
         if (userRole === "admin") {
             options.push({
                 id: "admin",
-                label: "University Admin",
+                label: "Admin",
                 color: "btn-primary",
             });
         }
@@ -1612,7 +1612,7 @@ function App() {
                     <div className="flex justify-between items-center wrap h-16">
                         <div className="flex items-center space-x-3">
                             <h1 className="text-2xl font-bold gradient-text">
-                                University Identity Verifier System
+                                Identity Verifier System
                             </h1>
                         </div>
 
@@ -1675,7 +1675,7 @@ function App() {
                 {!account ? (
                     <div className="text-center py-20">
                         <h2 className="text-4xl font-bold gradient-text mb-6">
-                            Welcome to University Identity Verification System
+                            Welcome to Identity Verification System
                         </h2>
                         <p className="text-xl text-gray-600 dark:text-gray-300 mb-12 max-w-2xl mx-auto">
                             Connect your wallet to get started with student
